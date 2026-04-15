@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #E3FDFD, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container{
+    width: 900px;
+    height: 520px;
+    background:white;
+    display:flex;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.12);
+    overflow:hidden;
+}
+
+/* LEFT SIDE */
+.left-side{
+    width:50%;
+    background: linear-gradient(135deg, #0A3D62, #3CAEA3);  /* warna seperti contoh */
+    color:white;
+    padding:60px 40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left-side h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.left-side p{
+    opacity:0.9;
+    margin-bottom:25px;
+}
+
+.btn-outline{
+    padding:12px 22px;
+    border:2px solid white;
+    text-decoration:none;
+    color:white;
+    border-radius:30px;
+    width:160px;
+    text-align:center;
+    transition:0.3s;
+}
+.btn-outline:hover{
+    background:white;
+    color:#2ebf91;
+}
+
+/* RIGHT SIDE */
+.right-side{
+    width:50%;
+    padding:60px 40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    animation: slide 0.8s ease forwards;
+}
+
+@keyframes slide {
+    from { transform: translateX(40px); opacity:0; }
+    to { transform: translateX(0); opacity:1; }
+}
+
+h2{
+    font-size:28px;
+    color: #0A3D62 ;
+    margin-bottom:20px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #cfcfcf;
+    border-radius:10px;
+    font-size:15px;
+    background:#f7f7f7;
+}
+
+input:focus{
+    border-color:#2ebf91;
+    outline:none;
+    background:white;
+}
+
+/* BUTTON */
+.btn{
+    width:100%;
+    padding:12px;
+    background: #0A3D62;
+    border:none;
+    border-radius:10px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    margin-top:10px;
+    transition:0.3s;
+}
+.btn:hover{
+    background:#0A3D62;
+}
+
+.error{
+    color: red;
+    margin-bottom:10px;
+}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+    .login-container{
+        flex-direction:column;
+        height:auto;
+        width:90%;
+    }
+    .left-side, .right-side{
+        width:100%;
+        padding:40px 25px;
+        text-align:center;
+    }
+    .btn-outline{
+        margin:auto;
+    }
+}

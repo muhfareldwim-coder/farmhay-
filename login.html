@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login & Register</title>
+    <link rel="stylesheet" href="regis.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+        <h1>Selamat Datang Di Perpustakaan Digital </h1>
+        <p>Untuk tetap terhubung dengan kami, silakan masuk menggunakan informasi pribadi Anda.</p>
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+
+        <!-- LOGIN -->
+        <div id="login-box" class="form-box active">
+            <h2>Masuk</h2>
+
+            <div class="form-group">
+                <input type="text" id="login-nama" placeholder="Nama Pengguna">
+            </div>
+
+            <div class="form-group">
+                <input type="password" id="login-password" placeholder="Password">
+            </div>
+
+            <p class="error" id="login-error"></p>
+
+            <button class="btn" onclick="login()">MASUK</button>
+
+            <p class="toggle-text">Belum punya akun? <span onclick="goRegister()" style="cursor: pointer; color: #667eea; font-weight: bold;">Daftar di sini</span></p>
+        </div>
+</div>
+</div>
